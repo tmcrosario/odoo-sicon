@@ -107,9 +107,9 @@ class Concession(models.Model):
         comodel_name="sicon.administrator", required=True
     )
 
-    grantor_id = fields.Many2one(comodel_name="sicon.grantor", required=True)
+    grantor_id = fields.Many2one(comodel_name="sicon.grantor")
 
-    zone_id = fields.Many2one(comodel_name="sicon.zone", required=True)
+    zone_id = fields.Many2one(comodel_name="sicon.zone")
 
     active = fields.Boolean(default=True)
 
